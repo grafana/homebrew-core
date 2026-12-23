@@ -1,8 +1,8 @@
 class NpmCheckUpdates < Formula
   desc "Find newer versions of dependencies than what your package.json allows"
   homepage "https://github.com/raineorshine/npm-check-updates"
-  url "https://registry.npmjs.org/npm-check-updates/-/npm-check-updates-18.0.1.tgz"
-  sha256 "78acf53174831af4e208f469a90242d277990bec0a356d408566cad182fa5f83"
+  url "https://registry.npmjs.org/npm-check-updates/-/npm-check-updates-23.1.0.tgz"
+  sha256 "bc1a4b712c260f2bbf0f1bf3a4cbfdad8e56e35160e5573adcaa8fc0d01b5667"
   license "Apache-2.0"
 
   bottle do
